@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="./style.css">
+  
+  <title>Frontend Mentor | Tip calculator app</title>
+
+</head>
+<body>
+  <main>
+
+    <section class="left__card">
+
+      <div class="bill__input">
+        <label for="bill">Bill</label>
+        <div class="input__icon-wrapper">
+          <img src="./images/icon-dollar.svg" alt="" class="input__icon" aria-hidden="true">
+        <input type="number" id="bill" placeholder="0">
+        </div>
+      </div>
+
+      <div class="select__tip">
+        <p>Select Tip %</p>
+        <div class="tip__options">
+          <button class="amount" aria-label="5% tip">5%</button>
+          <button class="amount" aria-label="10% tip">10%</button>
+          <button class="amount" aria-label="15% tip">15%</button>
+          <button class="amount" aria-label="25% tip">25%</button>
+          <button class="amount" aria-label="50% tip">50%</button>
+          <label for="custom-tip" class="visually-hidden">Custom Tip</label>
+          <input type="number" id="custom-tip" class="amount__custom" placeholder="Custom">
+        </div>
+      </div>
+
+      <div class="number__people" id="people-field">
+        <div class="number__people__header">
+          <label for="people">Number of People</label>
+          <span class="people__error" id="people-error" role="alert" hidden>Can't be zero</span>
+        </div>
+        <div class="input__icon-wrapper">
+          <img src="./images/icon-person.svg" alt="" class="input__icon" aria-hidden="true">
+          <input type="number" id="people" placeholder="0">
+        </div>
+      </div>
+
+    </section>
+
+    <section class="right__card">
+
+      <div class="tip__amount">
+        <div class="tip__text">
+          <span aria-live="polite">Tip Amount</span>
+          <span class="person__text">/ person</span>
+        </div>
+        <div class="amount__text">
+          <strong>$0.00</strong>
+        </div>
+      </div>
+
+      <div class="total__amount">
+        <div class="total__text">
+          <span aria-live="polite">Total</span>
+          <span class="person__text">/ person</span>
+        </div>
+        <div class="amount__text">
+          <strong>$0.00</strong>
+        </div>
+      </div>
+
+      <button class="reset__button" aria-label="Reset">Reset</button>
+
+
+    </section>
+
+    <script src="./index.js"></script>
+  </main>
+</body>
+</html>
